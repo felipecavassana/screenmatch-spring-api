@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.fcarvalho</groupId>
-	<artifactId>screenmatch-spring</artifactId>
+	<artifactId>screenmatch-spring-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>screenmatch</name>
 	<description>Demo project for Spring Boot without web</description>
